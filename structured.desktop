@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Structured
+Comment=Daily timeline planner (web.structured.app)
+Exec=structured-app
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupWMClass=structured-app
+Icon=structured
+#Hello how do you do
